@@ -1,0 +1,6 @@
+資料集
+https://www.kaggle.com/datasets/yasserh/housing-prices-dataset
+
+notebookllm研究主題
+https://www.kaggle.com/datasets/muhammadbinimran/housing-price-prediction-data/data
+https://www.kaggle.com/code/mkrhellol/housing-price-prediction

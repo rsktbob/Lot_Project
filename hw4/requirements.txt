@@ -1,0 +1,12 @@
+beautifulsoup4
+requests
+streamlit
+aisuite
+scikit-learn
+numpy
+faiss-cpu
+sentence-transformers
+pandas
+python-dotenv
+pydantic
+groq
